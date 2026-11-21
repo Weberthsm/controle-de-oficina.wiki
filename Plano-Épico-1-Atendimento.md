@@ -1,6 +1,6 @@
 # Plano e Estratégia de Testes — Épico 1: Atendimento: Placa, Abertura da OS e Itens
 
-**User Stories:** [US01](US01-Placa-Veiculo) (Cliente e Veículo pela Placa), [US02](US02-Abrir-OS-Itens) (Abertura da OS e Lançamento de Itens)
+**User Stories:** [US01](US01-Cliente-e-Veículo-pela-Placa) (Cliente e Veículo pela Placa), [US02](US02-Abertura-da-OS-e-Lançamento-de-Itens) (Abertura da OS e Lançamento de Itens)
 
 ---
 

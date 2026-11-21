@@ -1,6 +1,6 @@
 # US03 — Andamento da OS
 
-**Épico:** [Épico 2 — Andamento e Painel](Plano-Epic-2-Andamento-Painel) · **Perfil:** Atendente
+**Épico:** [Épico 2 — Andamento e Painel](Plano-Épico-2-Andamento-e-Painel) · **Perfil:** Atendente
 
 ## User Story
 

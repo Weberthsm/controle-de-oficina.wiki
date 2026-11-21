@@ -1,6 +1,6 @@
 # Plano e Estratégia de Testes — Épico 4: Acesso e Documentação da API
 
-**User Stories:** [US06](US06-Acesso-API) (Acesso Protegido por Token), [US07](US07-Documentacao-API) (Documentação da API)
+**User Stories:** [US06](US06-Acesso-Protegido-por-Token) (Acesso Protegido por Token), [US07](US07-Documentação-da-API) (Documentação da API)
 
 ---
 

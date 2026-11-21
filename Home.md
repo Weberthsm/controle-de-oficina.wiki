@@ -100,8 +100,8 @@ Lista completa em [docs/REGRAS-DE-NEGOCIO.md](https://github.com/Weberthsm/contr
 
 | Seção | Descrição |
 |---|---|
-| [User Stories](User-Stories) | Índice das 7 User Stories, com totais de condições e casos de teste |
-| [Plano Épico 1 — Atendimento](Plano-Epic-1-Atendimento) | US01, US02 |
-| [Plano Épico 2 — Andamento e Painel](Plano-Epic-2-Andamento-Painel) | US03, US04 |
-| [Plano Épico 3 — Aprovação pelo Cliente](Plano-Epic-3-Aprovacao-Cliente) | US05 |
-| [Plano Épico 4 — Acesso e Documentação](Plano-Epic-4-Acesso-Documentacao) | US06, US07 |
+| [User Stories](Índice-de-User-Stories) | Índice das 7 User Stories, com totais de condições e casos de teste |
+| [Plano Épico 1 — Atendimento](Plano-Épico-1-Atendimento) | US01, US02 |
+| [Plano Épico 2 — Andamento e Painel](Plano-Épico-2-Andamento-e-Painel) | US03, US04 |
+| [Plano Épico 3 — Aprovação pelo Cliente](Plano-Épico-3-Aprovação-pelo-Cliente) | US05 |
+| [Plano Épico 4 — Acesso e Documentação](Plano-Épico-4-Acesso-e-Documentação) | US06, US07 |

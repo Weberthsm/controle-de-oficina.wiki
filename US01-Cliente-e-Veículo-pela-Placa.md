@@ -1,6 +1,6 @@
 # US01 — Cliente e Veículo pela Placa
 
-**Épico:** [Épico 1 — Atendimento](Plano-Epic-1-Atendimento) · **Perfil:** Atendente
+**Épico:** [Épico 1 — Atendimento](Plano-Épico-1-Atendimento) · **Perfil:** Atendente
 
 ## User Story
 

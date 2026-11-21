@@ -1,6 +1,6 @@
 # Plano e Estratégia de Testes — Épico 2: Andamento da OS e Painel da Oficina
 
-**User Stories:** [US03](US03-Andamento-OS) (Andamento da OS), [US04](US04-Painel) (Painel da Oficina)
+**User Stories:** [US03](US03-Andamento-da-OS) (Andamento da OS), [US04](US04-Painel-da-Oficina) (Painel da Oficina)
 
 ---
 

@@ -1,6 +1,6 @@
 # US07 — Documentação da API
 
-**Épico:** [Épico 4 — Acesso e Documentação](Plano-Epic-4-Acesso-Documentacao) · **Perfil:** Desenvolvedor / QA
+**Épico:** [Épico 4 — Acesso e Documentação](Plano-Épico-4-Acesso-e-Documentação) · **Perfil:** Desenvolvedor / QA
 
 ## User Story
 

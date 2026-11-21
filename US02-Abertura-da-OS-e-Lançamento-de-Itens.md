@@ -1,6 +1,6 @@
 # US02 — Abertura da OS e Lançamento de Itens
 
-**Épico:** [Épico 1 — Atendimento](Plano-Epic-1-Atendimento) · **Perfil:** Atendente
+**Épico:** [Épico 1 — Atendimento](Plano-Épico-1-Atendimento) · **Perfil:** Atendente
 
 ## User Story
 

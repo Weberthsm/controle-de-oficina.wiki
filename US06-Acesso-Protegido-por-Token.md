@@ -1,6 +1,6 @@
 # US06 — Acesso Protegido por Token
 
-**Épico:** [Épico 4 — Acesso e Documentação](Plano-Epic-4-Acesso-Documentacao) · **Perfil:** Atendente
+**Épico:** [Épico 4 — Acesso e Documentação](Plano-Épico-4-Acesso-e-Documentação) · **Perfil:** Atendente
 
 ## User Story
 

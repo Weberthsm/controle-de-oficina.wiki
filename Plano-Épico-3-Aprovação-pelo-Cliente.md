@@ -1,6 +1,6 @@
 # Plano e Estratégia de Testes — Épico 3: Aprovação do Orçamento pelo Cliente
 
-**User Stories:** [US05](US05-Aprovacao-Cliente) (Aprovação do Orçamento pelo Cliente)
+**User Stories:** [US05](US05-Aprovação-do-Orçamento-pelo-Cliente) (Aprovação do Orçamento pelo Cliente)
 
 ---
 

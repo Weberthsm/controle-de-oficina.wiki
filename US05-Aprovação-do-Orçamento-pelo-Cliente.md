@@ -1,6 +1,6 @@
 # US05 — Aprovação do Orçamento pelo Cliente
 
-**Épico:** [Épico 3 — Aprovação pelo Cliente](Plano-Epic-3-Aprovacao-Cliente) · **Perfil:** Cliente da oficina
+**Épico:** [Épico 3 — Aprovação pelo Cliente](Plano-Épico-3-Aprovação-pelo-Cliente) · **Perfil:** Cliente da oficina
 
 ## User Story
 

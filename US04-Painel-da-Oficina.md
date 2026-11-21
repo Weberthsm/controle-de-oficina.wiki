@@ -1,6 +1,6 @@
 # US04 — Painel da Oficina
 
-**Épico:** [Épico 2 — Andamento e Painel](Plano-Epic-2-Andamento-Painel) · **Perfil:** Atendente / Dono
+**Épico:** [Épico 2 — Andamento e Painel](Plano-Épico-2-Andamento-e-Painel) · **Perfil:** Atendente / Dono
 
 ## User Story
 

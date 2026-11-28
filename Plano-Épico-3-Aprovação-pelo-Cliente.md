@@ -81,11 +81,13 @@ O Épico 3 cobre o link público que o cliente recebe pelo WhatsApp para aprovar
 
 ## 6. Automação de Testes
 
-Fora do escopo desta versão: o prompt do projeto determina **"Não crie testes automatizados"**. A execução é manual ou feita pela IA no navegador.
+Testes automatizados com **Playwright + TypeScript** (camadas de API e tela), na pasta [`tests/`](https://github.com/Weberthsm/controle-de-oficina/tree/main/tests) do repositório, rodando no GitHub Actions em todo pull request para a `main`.
 
-| ID | Condição candidata a automação | Camada |
-|---|---|---|
-| 1 | US05: ciclo de vida do link (pendente, respondido, vencido, invalidado), resposta única, limite de tentativas | API |
+| User Story | Situação | Camadas | Testes | Casos cobertos |
+|---|---|---|---|---|
+| [US05](US05-Aprovação-do-Orçamento-pelo-Cliente) | Pendente — candidatos: ciclo de vida do link (pendente, respondido, vencido, invalidado), resposta única, limite de tentativas | — | — | — |
+
+Arquivos, cobertura por caso de teste e comandos estão na seção **Automação** de cada User Story.
 
 ---
 

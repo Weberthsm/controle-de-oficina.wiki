@@ -85,12 +85,14 @@ O Épico 2 cobre o fluxo de status da OS (Aberta → Aguardando aprovação → 
 
 ## 6. Automação de Testes
 
-Fora do escopo desta versão: o prompt do projeto determina **"Não crie testes automatizados"**. A execução é manual ou feita pela IA no navegador.
+Testes automatizados com **Playwright + TypeScript** (camadas de API e tela), na pasta [`tests/`](https://github.com/Weberthsm/controle-de-oficina/tree/main/tests) do repositório, rodando no GitHub Actions em todo pull request para a `main`.
 
-| ID | Condição candidata a automação | Camada |
-|---|---|---|
-| 1 | US03: transições de status permitidas e proibidas, conteúdo da mensagem do WhatsApp | API |
-| 2 | US04: contagem e ordenação das colunas, busca nas encerradas | API |
+| User Story | Situação | Camadas | Testes | Casos cobertos |
+|---|---|---|---|---|
+| [US03](US03-Andamento-da-OS) | Pendente — candidatos: transições de status permitidas e proibidas, conteúdo da mensagem do WhatsApp | — | — | — |
+| [US04](US04-Painel-da-Oficina) | Pendente — candidatos: contagem e ordenação das colunas, busca nas encerradas | — | — | — |
+
+Arquivos, cobertura por caso de teste e comandos estão na seção **Automação** de cada User Story.
 
 ---
 

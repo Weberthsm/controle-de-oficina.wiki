@@ -36,13 +36,13 @@
 
 ## Casos de Teste
 
-| TC | Título | Tipo | Camada | CTs cobertas |
-|---|---|---|---|---|
-| TC01 | Abrir o Swagger e localizar as rotas por grupo | Positivo | API | CT01 |
-| TC02 | Baixar a especificação OpenAPI e conferir a versão | Positivo | API | CT02 |
-| TC03 | Login pelo Swagger, Authorize e chamada protegida | Positivo | API | CT03 |
-| TC04 | Conferir códigos de erro documentados nas rotas de OS | Positivo | API | CT04 |
-| TC05 | Verificação de saúde sem token | Positivo | API | CT05 |
+| TC | Título | Tipo | Camada | CTs cobertas | Automatizado |
+|---|---|---|---|---|---|
+| TC01 | Abrir o Swagger e localizar as rotas por grupo | Positivo | API | CT01 | — |
+| TC02 | Baixar a especificação OpenAPI e conferir a versão | Positivo | API | CT02 | — |
+| TC03 | Login pelo Swagger, Authorize e chamada protegida | Positivo | API | CT03 | — |
+| TC04 | Conferir códigos de erro documentados nas rotas de OS | Positivo | API | CT04 | — |
+| TC05 | Verificação de saúde sem token | Positivo | API | CT05 | — |
 
 ---
 
@@ -58,6 +58,6 @@
 
 ## Automação
 
-Não há testes automatizados nesta versão: o prompt do projeto determina **"Não crie testes automatizados"**. Os casos acima são executados manualmente ou pela IA no navegador.
+Ainda não automatizada. Os casos acima são executados manualmente ou pela IA no navegador.
 
-Candidatos a automação numa versão futura: validação da especificação OpenAPI.
+Candidatos a automação: validação da especificação OpenAPI.

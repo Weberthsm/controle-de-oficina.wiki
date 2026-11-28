@@ -38,15 +38,15 @@
 
 ## Casos de Teste
 
-| TC | Título | Tipo | Camada | CTs cobertas |
-|---|---|---|---|---|
-| TC01 | Login com o usuário de demonstração | Positivo | Ambas | CT01 |
-| TC02 | Login com senha errada | Negativo | Ambas | CT02 |
-| TC03 | Login sem usuário e sem senha | Negativo | API | CT03 |
-| TC04 | Chamar rotas de OS sem token, com token inválido e com token alterado | Permissão | API | CT04 |
-| TC05 | Chamar saúde, Swagger e página pública sem token | Positivo | API | CT05 |
-| TC06 | Abrir uma tela protegida sem estar logado | Permissão | Web | CT06 |
-| TC07 | Token expirado durante o uso da tela | Borda | Web | CT07 |
+| TC | Título | Tipo | Camada | CTs cobertas | Automatizado |
+|---|---|---|---|---|---|
+| TC01 | Login com o usuário de demonstração | Positivo | Ambas | CT01 | — |
+| TC02 | Login com senha errada | Negativo | Ambas | CT02 | — |
+| TC03 | Login sem usuário e sem senha | Negativo | API | CT03 | — |
+| TC04 | Chamar rotas de OS sem token, com token inválido e com token alterado | Permissão | API | CT04 | — |
+| TC05 | Chamar saúde, Swagger e página pública sem token | Positivo | API | CT05 | — |
+| TC06 | Abrir uma tela protegida sem estar logado | Permissão | Web | CT06 | — |
+| TC07 | Token expirado durante o uso da tela | Borda | Web | CT07 | — |
 
 ---
 
@@ -68,6 +68,6 @@
 
 ## Automação
 
-Não há testes automatizados nesta versão: o prompt do projeto determina **"Não crie testes automatizados"**. Os casos acima são executados manualmente ou pela IA no navegador.
+Ainda não automatizada. Os casos acima são executados manualmente ou pela IA no navegador.
 
-Candidatos a automação numa versão futura: exigência de token em todas as rotas de negócio.
+Candidatos a automação: exigência de token em todas as rotas de negócio.

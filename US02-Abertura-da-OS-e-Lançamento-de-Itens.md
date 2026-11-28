@@ -53,26 +53,26 @@
 
 ## Casos de Teste
 
-| TC | Título | Tipo | Camada | CTs cobertas |
-|---|---|---|---|---|
-| TC01 | Abrir OS para veículo sem OS anterior | Positivo | Ambas | CT01, CT02 |
-| TC02 | Numeração continua após cancelamento e reinício da tela | Positivo | API | CT02 |
-| TC03 | Abrir OS sem km e sem relato | Negativo | API | CT03, CT05 |
-| TC04 | Km com ponto, vírgula ou texto | Negativo | API | CT03 |
-| TC05 | Km igual ao da última OS é aceito; 1 km a menos é recusado | Borda | API | CT04 |
-| TC06 | Km menor que o de uma OS cancelada | Borda | API | CT04 |
-| TC07 | Abrir OS para placa não cadastrada | Negativo | API | CT06 |
-| TC08 | Abrir segunda OS com uma em andamento | Negativo | Ambas | CT07 |
-| TC09 | Nova OS liberada depois de Entregue ou Cancelada | Positivo | API | CT07 |
-| TC10 | Incluir item de Serviço e de Peça com quantidade maior que 1 | Positivo | Ambas | CT08, CT09, CT10 |
-| TC11 | Item com tipo inválido, descrição vazia, quantidade 0 e valor 0,001 | Negativo | API | CT08, CT09, CT10 |
-| TC12 | Total com 5% de desconto (329,80 → 313,31) | Positivo | Ambas | CT11 |
-| TC13 | Arredondamento do desconto ao centavo (10,05 com 10% → 9,04) | Borda | API | CT11 |
-| TC14 | Desconto nos limites (0, 7,5 e 10 aceitos; 10,01 e 15 recusados) | Borda | API | CT12 |
-| TC15 | Editar item recalcula sem duplicar; remover item recalcula | Positivo | Ambas | CT13 |
-| TC16 | Incluir item ou aplicar desconto em OS Aguardando aprovação | Negativo | Ambas | CT14 |
-| TC17 | Valor com milhar exibido como R$ 1.234,56 | Positivo | Web | CT15 |
-| TC18 | Incluir item sem token | Permissão | API | CT08 |
+| TC | Título | Tipo | Camada | CTs cobertas | Automatizado |
+|---|---|---|---|---|---|
+| TC01 | Abrir OS para veículo sem OS anterior | Positivo | Ambas | CT01, CT02 | API e tela |
+| TC02 | Numeração continua após cancelamento e reinício da tela | Positivo | API | CT02 | API |
+| TC03 | Abrir OS sem km e sem relato | Negativo | API | CT03, CT05 | API e tela |
+| TC04 | Km com ponto, vírgula ou texto | Negativo | API | CT03 | API |
+| TC05 | Km igual ao da última OS é aceito; 1 km a menos é recusado | Borda | API | CT04 | API |
+| TC06 | Km menor que o de uma OS cancelada | Borda | API | CT04 | API e tela |
+| TC07 | Abrir OS para placa não cadastrada | Negativo | API | CT06 | API |
+| TC08 | Abrir segunda OS com uma em andamento | Negativo | Ambas | CT07 | API e tela |
+| TC09 | Nova OS liberada depois de Entregue ou Cancelada | Positivo | API | CT07 | API |
+| TC10 | Incluir item de Serviço e de Peça com quantidade maior que 1 | Positivo | Ambas | CT08, CT09, CT10 | API e tela |
+| TC11 | Item com tipo inválido, descrição vazia, quantidade 0 e valor 0,001 | Negativo | API | CT08, CT09, CT10 | API e tela |
+| TC12 | Total com 5% de desconto (329,80 → 313,31) | Positivo | Ambas | CT11 | API e tela |
+| TC13 | Arredondamento do desconto ao centavo (10,05 com 10% → 9,04) | Borda | API | CT11 | API |
+| TC14 | Desconto nos limites (0, 7,5 e 10 aceitos; 10,01 e 15 recusados) | Borda | API | CT12 | API e tela |
+| TC15 | Editar item recalcula sem duplicar; remover item recalcula | Positivo | Ambas | CT13 | API e tela |
+| TC16 | Incluir item ou aplicar desconto em OS Aguardando aprovação | Negativo | Ambas | CT14 | API e tela |
+| TC17 | Valor com milhar exibido como R$ 1.234,56 | Positivo | Web | CT15 | Tela |
+| TC18 | Incluir item sem token | Permissão | API | CT08 | API |
 
 ---
 
@@ -101,6 +101,23 @@
 
 ## Automação
 
-Não há testes automatizados nesta versão: o prompt do projeto determina **"Não crie testes automatizados"**. Os casos acima são executados manualmente ou pela IA no navegador.
+Automatizada com **Playwright + TypeScript** (pasta [`tests/`](https://github.com/Weberthsm/controle-de-oficina/tree/main/tests) do repositório): **48 testes**, cobrindo 18 de 18 casos de teste. A coluna **Automatizado** da tabela de casos mostra em que camada cada um roda.
 
-Candidatos a automação numa versão futura: cálculo do total e do desconto, limites de quantidade e valor, km mínimo, OS em andamento.
+| Arquivo | Camada | Testes |
+|---|---|---|
+| [`tests/ordens/api/abertura-os.api.spec.ts`](https://github.com/Weberthsm/controle-de-oficina/blob/main/tests/ordens/api/abertura-os.api.spec.ts) | API | 12 |
+| [`tests/ordens/api/itens-os.api.spec.ts`](https://github.com/Weberthsm/controle-de-oficina/blob/main/tests/ordens/api/itens-os.api.spec.ts) | API | 24 |
+| [`tests/ordens/web/abertura-os.web.spec.ts`](https://github.com/Weberthsm/controle-de-oficina/blob/main/tests/ordens/web/abertura-os.web.spec.ts) | Tela | 4 |
+| [`tests/ordens/web/itens-os.web.spec.ts`](https://github.com/Weberthsm/controle-de-oficina/blob/main/tests/ordens/web/itens-os.web.spec.ts) | Tela | 8 |
+
+Cada teste cria a própria massa pela API (veículo com placa aleatória e OS nova), então os testes são independentes entre si e dos dados de teste.
+
+**Como rodar** (na raiz do repositório):
+
+```bash
+npm run test:api   # só API
+npm run test:e2e   # só tela
+npm test           # as duas camadas
+```
+
+**Integração contínua:** os testes rodam no GitHub Actions em todo pull request para a `main` ([![Testes](https://github.com/Weberthsm/controle-de-oficina/actions/workflows/testes.yml/badge.svg?event=pull_request)](https://github.com/Weberthsm/controle-de-oficina/actions/workflows/testes.yml)).

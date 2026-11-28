@@ -73,12 +73,14 @@ O Épico 4 cobre o acesso protegido por token JWT e a documentação da API no S
 
 ## 6. Automação de Testes
 
-Fora do escopo desta versão: o prompt do projeto determina **"Não crie testes automatizados"**. A execução é manual ou feita pela IA no navegador.
+Testes automatizados com **Playwright + TypeScript** (camadas de API e tela), na pasta [`tests/`](https://github.com/Weberthsm/controle-de-oficina/tree/main/tests) do repositório, rodando no GitHub Actions em todo pull request para a `main`.
 
-| ID | Condição candidata a automação | Camada |
-|---|---|---|
-| 1 | US06: exigência de token em todas as rotas de negócio | API |
-| 2 | US07: validação da especificação OpenAPI | API |
+| User Story | Situação | Camadas | Testes | Casos cobertos |
+|---|---|---|---|---|
+| [US06](US06-Acesso-Protegido-por-Token) | Pendente — candidatos: exigência de token em todas as rotas de negócio | — | — | — |
+| [US07](US07-Documentação-da-API) | Pendente — candidatos: validação da especificação OpenAPI | — | — | — |
+
+Arquivos, cobertura por caso de teste e comandos estão na seção **Automação** de cada User Story.
 
 ---
 

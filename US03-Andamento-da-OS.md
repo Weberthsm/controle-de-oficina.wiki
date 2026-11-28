@@ -44,21 +44,21 @@
 
 ## Casos de Teste
 
-| TC | Título | Tipo | Camada | CTs cobertas |
-|---|---|---|---|---|
-| TC01 | Fluxo completo do início à entrega | Positivo | Ambas | CT01, CT08 |
-| TC02 | Pular etapa (Aberta → Pronta) | Negativo | API | CT01 |
-| TC03 | Enviar para aprovação sem itens | Negativo | Ambas | CT02 |
-| TC04 | Devolver para Aberta, ajustar itens e reenviar | Positivo | Ambas | CT03 |
-| TC05 | Mensagem e link do WhatsApp com desconto e quantidade maior que 1 | Positivo | Ambas | CT04 |
-| TC06 | Pedir link do WhatsApp com a OS Aberta | Negativo | API | CT04 |
-| TC07 | Cancelar a partir de cada status em andamento | Positivo | API | CT05 |
-| TC08 | Cancelar sem motivo ou só com espaços | Negativo | Ambas | CT06 |
-| TC09 | Alterar OS Entregue ou Cancelada | Negativo | Ambas | CT07 |
-| TC10 | Histórico com devolução e cancelamento na ordem | Positivo | Ambas | CT08 |
-| TC11 | Desistir da entrega na confirmação | Borda | Web | CT09 |
-| TC12 | Mudança de status depois de outra pessoa já ter mudado | Borda | API | CT10 |
-| TC13 | Mudar status sem token | Permissão | API | CT01 |
+| TC | Título | Tipo | Camada | CTs cobertas | Automatizado |
+|---|---|---|---|---|---|
+| TC01 | Fluxo completo do início à entrega | Positivo | Ambas | CT01, CT08 | — |
+| TC02 | Pular etapa (Aberta → Pronta) | Negativo | API | CT01 | — |
+| TC03 | Enviar para aprovação sem itens | Negativo | Ambas | CT02 | — |
+| TC04 | Devolver para Aberta, ajustar itens e reenviar | Positivo | Ambas | CT03 | — |
+| TC05 | Mensagem e link do WhatsApp com desconto e quantidade maior que 1 | Positivo | Ambas | CT04 | — |
+| TC06 | Pedir link do WhatsApp com a OS Aberta | Negativo | API | CT04 | — |
+| TC07 | Cancelar a partir de cada status em andamento | Positivo | API | CT05 | — |
+| TC08 | Cancelar sem motivo ou só com espaços | Negativo | Ambas | CT06 | — |
+| TC09 | Alterar OS Entregue ou Cancelada | Negativo | Ambas | CT07 | — |
+| TC10 | Histórico com devolução e cancelamento na ordem | Positivo | Ambas | CT08 | — |
+| TC11 | Desistir da entrega na confirmação | Borda | Web | CT09 | — |
+| TC12 | Mudança de status depois de outra pessoa já ter mudado | Borda | API | CT10 | — |
+| TC13 | Mudar status sem token | Permissão | API | CT01 | — |
 
 ---
 
@@ -81,6 +81,6 @@
 
 ## Automação
 
-Não há testes automatizados nesta versão: o prompt do projeto determina **"Não crie testes automatizados"**. Os casos acima são executados manualmente ou pela IA no navegador.
+Ainda não automatizada. Os casos acima são executados manualmente ou pela IA no navegador.
 
-Candidatos a automação numa versão futura: transições de status permitidas e proibidas, conteúdo da mensagem do WhatsApp.
+Candidatos a automação: transições de status permitidas e proibidas, conteúdo da mensagem do WhatsApp.

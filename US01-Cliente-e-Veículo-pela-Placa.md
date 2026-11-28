@@ -48,24 +48,24 @@
 
 ## Casos de Teste
 
-| TC | Título | Tipo | Camada | CTs cobertas |
-|---|---|---|---|---|
-| TC01 | Busca com placa antiga sem e com hífen encontra o veículo | Positivo | Ambas | CT01, CT03 |
-| TC02 | Busca com placa Mercosul em minúsculas encontra o veículo | Positivo | Ambas | CT02, CT03 |
-| TC03 | Limites dos formatos (AAA0000, ZZZ9999, XYZ0A00, ZZZ9Z99) são aceitos | Borda | API | CT01, CT02 |
-| TC04 | Placas com quantidade errada de caracteres são recusadas | Negativo | Ambas | CT04 |
-| TC05 | Placa Mercosul com hífen ou posições trocadas é recusada | Negativo | Ambas | CT04 |
-| TC06 | Placa com espaço, acento ou separador diferente é recusada | Negativo | API | CT04 |
-| TC07 | Cadastro rápido de placa não cadastrada | Positivo | Ambas | CT08, CT05 |
-| TC08 | Placa cadastrada mostra dados do veículo e histórico ordenado | Positivo | Ambas | CT07 |
-| TC09 | Cadastro com placa já existente em outra grafia | Negativo | API | CT06 |
-| TC10 | Cadastro sem marca/modelo e sem nome do cliente | Negativo | API | CT09 |
-| TC11 | Ano nos limites (1949, 1950, ano atual + 1, ano atual + 2) | Borda | API | CT10 |
-| TC12 | Ano não numérico ou enviado como texto | Negativo | API | CT10 |
-| TC13 | WhatsApp formatado com 10 e 11 dígitos é aceito e gravado só com dígitos | Positivo | API | CT11 |
-| TC14 | WhatsApp com 9 dígitos, 12 dígitos ou letras | Negativo | API | CT11 |
-| TC15 | Cadastro com campo extra não previsto | Negativo | API | CT12 |
-| TC16 | Busca e cadastro sem token | Permissão | API | CT08 |
+| TC | Título | Tipo | Camada | CTs cobertas | Automatizado |
+|---|---|---|---|---|---|
+| TC01 | Busca com placa antiga sem e com hífen encontra o veículo | Positivo | Ambas | CT01, CT03 | — |
+| TC02 | Busca com placa Mercosul em minúsculas encontra o veículo | Positivo | Ambas | CT02, CT03 | — |
+| TC03 | Limites dos formatos (AAA0000, ZZZ9999, XYZ0A00, ZZZ9Z99) são aceitos | Borda | API | CT01, CT02 | — |
+| TC04 | Placas com quantidade errada de caracteres são recusadas | Negativo | Ambas | CT04 | — |
+| TC05 | Placa Mercosul com hífen ou posições trocadas é recusada | Negativo | Ambas | CT04 | — |
+| TC06 | Placa com espaço, acento ou separador diferente é recusada | Negativo | API | CT04 | — |
+| TC07 | Cadastro rápido de placa não cadastrada | Positivo | Ambas | CT08, CT05 | — |
+| TC08 | Placa cadastrada mostra dados do veículo e histórico ordenado | Positivo | Ambas | CT07 | — |
+| TC09 | Cadastro com placa já existente em outra grafia | Negativo | API | CT06 | — |
+| TC10 | Cadastro sem marca/modelo e sem nome do cliente | Negativo | API | CT09 | — |
+| TC11 | Ano nos limites (1949, 1950, ano atual + 1, ano atual + 2) | Borda | API | CT10 | — |
+| TC12 | Ano não numérico ou enviado como texto | Negativo | API | CT10 | — |
+| TC13 | WhatsApp formatado com 10 e 11 dígitos é aceito e gravado só com dígitos | Positivo | API | CT11 | — |
+| TC14 | WhatsApp com 9 dígitos, 12 dígitos ou letras | Negativo | API | CT11 | — |
+| TC15 | Cadastro com campo extra não previsto | Negativo | API | CT12 | — |
+| TC16 | Busca e cadastro sem token | Permissão | API | CT08 | — |
 
 ---
 
@@ -93,6 +93,6 @@
 
 ## Automação
 
-Não há testes automatizados nesta versão: o prompt do projeto determina **"Não crie testes automatizados"**. Os casos acima são executados manualmente ou pela IA no navegador.
+Ainda não automatizada. Os casos acima são executados manualmente ou pela IA no navegador.
 
-Candidatos a automação numa versão futura: validação e normalização da placa, limites do ano e do WhatsApp, placa duplicada.
+Candidatos a automação: validação e normalização da placa, limites do ano e do WhatsApp, placa duplicada.

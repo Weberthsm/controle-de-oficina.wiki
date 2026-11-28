@@ -100,12 +100,14 @@ O Épico 1 cobre o início do atendimento: a placa como porta de entrada (busca,
 
 ## 6. Automação de Testes
 
-Fora do escopo desta versão: o prompt do projeto determina **"Não crie testes automatizados"**. A execução é manual ou feita pela IA no navegador.
+Testes automatizados com **Playwright + TypeScript** (camadas de API e tela), na pasta [`tests/`](https://github.com/Weberthsm/controle-de-oficina/tree/main/tests) do repositório, rodando no GitHub Actions em todo pull request para a `main`.
 
-| ID | Condição candidata a automação | Camada |
-|---|---|---|
-| 1 | US01: validação e normalização da placa, limites do ano e do WhatsApp, placa duplicada | API |
-| 2 | US02: cálculo do total e do desconto, limites de quantidade e valor, km mínimo, OS em andamento | API |
+| User Story | Situação | Camadas | Testes | Casos cobertos |
+|---|---|---|---|---|
+| [US01](US01-Cliente-e-Veículo-pela-Placa) | Pendente — candidatos: validação e normalização da placa, limites do ano e do WhatsApp, placa duplicada | — | — | — |
+| [US02](US02-Abertura-da-OS-e-Lançamento-de-Itens) | Automatizada | API e tela | 48 | 18 de 18 |
+
+Arquivos, cobertura por caso de teste e comandos estão na seção **Automação** de cada User Story.
 
 ---
 

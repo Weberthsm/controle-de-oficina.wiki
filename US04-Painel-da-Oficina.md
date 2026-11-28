@@ -41,18 +41,18 @@
 
 ## Casos de Teste
 
-| TC | Título | Tipo | Camada | CTs cobertas |
-|---|---|---|---|---|
-| TC01 | Colunas e contadores com uma OS em cada status | Positivo | Web | CT01 |
-| TC02 | Conteúdo do cartão da OS | Positivo | Web | CT02 |
-| TC03 | Ordem dos cartões pela data de abertura | Borda | Ambas | CT03 |
-| TC04 | OS entregue e OS cancelada saem do quadro | Positivo | Ambas | CT04 |
-| TC05 | Busca nas encerradas (vazia, exata, com hífen, parcial e sem resultado) | Positivo | Ambas | CT05 |
-| TC06 | Avançar pelo cartão até Pronta | Positivo | Web | CT06 |
-| TC07 | Avançar pelo cartão uma OS sem itens | Negativo | Web | CT06 |
-| TC08 | Etiquetas de aprovação e recusa pelo cliente | Positivo | Web | CT07 |
-| TC09 | Tempo no status atualiza sozinho | Borda | Web | CT08 |
-| TC10 | Listar OS sem token | Permissão | API | CT01 |
+| TC | Título | Tipo | Camada | CTs cobertas | Automatizado |
+|---|---|---|---|---|---|
+| TC01 | Colunas e contadores com uma OS em cada status | Positivo | Web | CT01 | — |
+| TC02 | Conteúdo do cartão da OS | Positivo | Web | CT02 | — |
+| TC03 | Ordem dos cartões pela data de abertura | Borda | Ambas | CT03 | — |
+| TC04 | OS entregue e OS cancelada saem do quadro | Positivo | Ambas | CT04 | — |
+| TC05 | Busca nas encerradas (vazia, exata, com hífen, parcial e sem resultado) | Positivo | Ambas | CT05 | — |
+| TC06 | Avançar pelo cartão até Pronta | Positivo | Web | CT06 | — |
+| TC07 | Avançar pelo cartão uma OS sem itens | Negativo | Web | CT06 | — |
+| TC08 | Etiquetas de aprovação e recusa pelo cliente | Positivo | Web | CT07 | — |
+| TC09 | Tempo no status atualiza sozinho | Borda | Web | CT08 | — |
+| TC10 | Listar OS sem token | Permissão | API | CT01 | — |
 
 ---
 
@@ -68,6 +68,6 @@
 
 ## Automação
 
-Não há testes automatizados nesta versão: o prompt do projeto determina **"Não crie testes automatizados"**. Os casos acima são executados manualmente ou pela IA no navegador.
+Ainda não automatizada. Os casos acima são executados manualmente ou pela IA no navegador.
 
-Candidatos a automação numa versão futura: contagem e ordenação das colunas, busca nas encerradas.
+Candidatos a automação: contagem e ordenação das colunas, busca nas encerradas.

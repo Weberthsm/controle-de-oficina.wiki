@@ -50,22 +50,22 @@
 
 ## Casos de Teste
 
-| TC | Título | Tipo | Camada | CTs cobertas |
-|---|---|---|---|---|
-| TC01 | Enviar para aprovação gera link presente na OS e no WhatsApp | Positivo | Ambas | CT01 |
-| TC02 | Abrir a página do link sem login e conferir os dados | Positivo | Ambas | CT02, CT03 |
-| TC03 | Aprovar pelo link com nome e confirmação | Positivo | Ambas | CT06, CT10 |
-| TC04 | Aprovar sem nome ou sem confirmação | Negativo | Ambas | CT06 |
-| TC05 | Recusar pelo link com motivo | Positivo | Ambas | CT07, CT10 |
-| TC06 | Recusar sem motivo | Negativo | Ambas | CT07 |
-| TC07 | Responder duas vezes o mesmo link | Negativo | Ambas | CT08 |
-| TC08 | Atendente aprova antes e cliente tenta responder | Borda | Ambas | CT09 |
-| TC09 | Link antigo depois de reenviar para aprovação | Negativo | API | CT05 |
-| TC10 | Link depois de devolver para Aberta ou cancelar | Negativo | API | CT05 |
-| TC11 | Link vencido (VALIDADE_LINK_HORAS baixo) | Borda | API | CT04, CT13 |
-| TC12 | Código inexistente e código curto | Negativo | API | CT11 |
-| TC13 | Mais de 20 requisições por minuto | Borda | API | CT12 |
-| TC14 | Página pública não dá acesso às rotas protegidas | Permissão | API | CT02 |
+| TC | Título | Tipo | Camada | CTs cobertas | Automatizado |
+|---|---|---|---|---|---|
+| TC01 | Enviar para aprovação gera link presente na OS e no WhatsApp | Positivo | Ambas | CT01 | — |
+| TC02 | Abrir a página do link sem login e conferir os dados | Positivo | Ambas | CT02, CT03 | — |
+| TC03 | Aprovar pelo link com nome e confirmação | Positivo | Ambas | CT06, CT10 | — |
+| TC04 | Aprovar sem nome ou sem confirmação | Negativo | Ambas | CT06 | — |
+| TC05 | Recusar pelo link com motivo | Positivo | Ambas | CT07, CT10 | — |
+| TC06 | Recusar sem motivo | Negativo | Ambas | CT07 | — |
+| TC07 | Responder duas vezes o mesmo link | Negativo | Ambas | CT08 | — |
+| TC08 | Atendente aprova antes e cliente tenta responder | Borda | Ambas | CT09 | — |
+| TC09 | Link antigo depois de reenviar para aprovação | Negativo | API | CT05 | — |
+| TC10 | Link depois de devolver para Aberta ou cancelar | Negativo | API | CT05 | — |
+| TC11 | Link vencido (VALIDADE_LINK_HORAS baixo) | Borda | API | CT04, CT13 | — |
+| TC12 | Código inexistente e código curto | Negativo | API | CT11 | — |
+| TC13 | Mais de 20 requisições por minuto | Borda | API | CT12 | — |
+| TC14 | Página pública não dá acesso às rotas protegidas | Permissão | API | CT02 | — |
 
 ---
 
@@ -90,6 +90,6 @@
 
 ## Automação
 
-Não há testes automatizados nesta versão: o prompt do projeto determina **"Não crie testes automatizados"**. Os casos acima são executados manualmente ou pela IA no navegador.
+Ainda não automatizada. Os casos acima são executados manualmente ou pela IA no navegador.
 
-Candidatos a automação numa versão futura: ciclo de vida do link (pendente, respondido, vencido, invalidado), resposta única, limite de tentativas.
+Candidatos a automação: ciclo de vida do link (pendente, respondido, vencido, invalidado), resposta única, limite de tentativas.

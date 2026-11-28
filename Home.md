@@ -28,8 +28,11 @@ Projeto de portfólio pessoal. Código em [Weberthsm/controle-de-oficina](https:
 | Pinia | Estado (sessão e avisos) |
 | Axios (com interceptors) | Chamadas à API, token e sessão expirada |
 
-### Testes
-Não há testes automatizados nesta versão, por regra do prompt do projeto. Os planos de teste por épico estão nesta wiki.
+### Testes (`tests/`)
+| Tecnologia | Uso |
+|---|---|
+| Playwright + TypeScript | Testes de API e de tela (E2E), no padrão actions + fixtures |
+| GitHub Actions | Roda as duas camadas em todo pull request para a `main` |
 
 ---
 
@@ -38,7 +41,7 @@ Não há testes automatizados nesta versão, por regra do prompt do projeto. Os 
 Pré-requisito: **Node.js 20 ou superior**.
 
 ```bash
-# Instalar as dependências da raiz, da API e do front-end
+# Instalar as dependências da raiz, da API, do front-end e dos testes
 npm run instalar
 
 # Subir API e front-end juntos
@@ -48,6 +51,35 @@ npm run dev
 A API sobe em `http://localhost:3000/api` e o front-end em `http://localhost:5173`. Na primeira instalação, o mongodb-memory-server baixa o binário do MongoDB (cerca de 100 MB).
 
 > O banco é **em memória**: sempre que a API reinicia, os dados voltam ao estado inicial.
+
+---
+
+## Testes Automatizados
+
+[![Testes](https://github.com/Weberthsm/controle-de-oficina/actions/workflows/testes.yml/badge.svg?event=pull_request)](https://github.com/Weberthsm/controle-de-oficina/actions/workflows/testes.yml)
+
+A pasta [`tests/`](https://github.com/Weberthsm/controle-de-oficina/tree/main/tests) tem testes de **API** (`*.api.spec.ts`) e de **tela** (`*.web.spec.ts`), organizados por módulo (`tests/<modulo>/{actions,data,api,web}/`). Cada teste cria a própria massa pela API, então os testes são independentes e rodam em paralelo.
+
+```bash
+# uma vez: navegador usado nos testes de tela
+npm run instalar-navegador --prefix tests
+
+npm test           # API e tela (sobe API e front se não estiverem no ar)
+npm run test:api   # só API
+npm run test:e2e   # só tela
+```
+
+| User Story | Situação | Testes |
+|---|---|---|
+| [US01 — Cliente e Veículo pela Placa](US01-Cliente-e-Veículo-pela-Placa) | Pendente | — |
+| [US02 — Abertura da OS e Lançamento de Itens](US02-Abertura-da-OS-e-Lançamento-de-Itens) | Automatizada | 48 |
+| [US03 — Andamento da OS](US03-Andamento-da-OS) | Pendente | — |
+| [US04 — Painel da Oficina](US04-Painel-da-Oficina) | Pendente | — |
+| [US05 — Aprovação do Orçamento pelo Cliente](US05-Aprovação-do-Orçamento-pelo-Cliente) | Pendente | — |
+| [US06 — Acesso Protegido por Token](US06-Acesso-Protegido-por-Token) | Pendente | — |
+| [US07 — Documentação da API](US07-Documentação-da-API) | Pendente | — |
+
+No GitHub Actions ([workflow Testes](https://github.com/Weberthsm/controle-de-oficina/actions/workflows/testes.yml)), as duas camadas rodam em todo pull request para a `main`; o relatório do Playwright fica como artefato da execução. Detalhes no [README](https://github.com/Weberthsm/controle-de-oficina#testes).
 
 ---
 
@@ -92,6 +124,7 @@ Lista completa em [docs/REGRAS-DE-NEGOCIO.md](https://github.com/Weberthsm/contr
 | Documentação Swagger | `http://localhost:3000/api/docs` |
 | Especificação OpenAPI (JSON) | `http://localhost:3000/api/docs-json` |
 | Página do cliente | `http://localhost:5173/orcamento/<código>` (link exibido na OS em Aguardando aprovação) |
+| Relatório de testes | `npm run report --prefix tests` (local) ou artefato `relatorio-playwright` no [GitHub Actions](https://github.com/Weberthsm/controle-de-oficina/actions/workflows/testes.yml) |
 | Repositório GitHub | [Weberthsm/controle-de-oficina](https://github.com/Weberthsm/controle-de-oficina) |
 
 ---
